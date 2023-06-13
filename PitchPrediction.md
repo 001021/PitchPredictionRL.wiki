@@ -76,26 +76,42 @@
  - **Web**
 <br>
 <img width="800" height="700" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/e4ccca4c-ef10-4e7f-a29d-0743d4c0ceaf">
+<br>
+<br>
+<br>
+<br>
 
  - **User Input**
 > User needs to input the following baseball game situation:  
-Pitcher name, Strike count, Ball count, Base situation, Out count, Inning, Pitch count, Score difference, Last three pitches thrown
+> Pitcher name, Strike count, Ball count, Base situation, Out count, Inning, Pitch count, Score difference, Last three pitches thrown
 <br>
 <img width="285" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/fcb2c727-6379-40af-8791-69c6e0ef6722">
+<br>
+<br>
+<br>
+<br>
+
 
  - **Click Predict Button**
 > Enter all the variable values regarding the game situation and click the pitch prediction button
 <br>
 <img width="201" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/40b4bdd1-fe69-4004-8e75-3279fb5e2759"> 
+<br>
+
+<br>
+<br>
+<br>
 
 
  - **Result**
-> The user can see three possible outcomes:
+> The user can see three possible outcomes:  
 > pitcher's next pitch prediction, recommended actions for the batter, and pitching motion analysis
 <br>
 <img width="482" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/220493f2-9bd5-4e17-8707-a193ca915c39">
+<br>
 
-
+<br>
+<br>
 <br>
 
 ---
