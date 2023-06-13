@@ -1,19 +1,13 @@
 
 <p align="center"><img width="570" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/609e82cd-4770-424d-b15a-782def482fb1"></p>
 
-<div align=center><h1>⚾ Pitch Prediction</h1></div>
-
-<div align=center>
-
-<h3 align='center'>구종 예측블라블라설명</h3>
+<div>
+  <h1>⚾ Pitch Prediction</h1>
+  <h3 align='center'>구종 예측 블라블라</h3>
   <br>
-  <p align='center'> YouTube Link: https://google.com</p>
-<br>
-  <p align='center'> WebSite : https://pitchingbaseball.duckdns.org/</p>
+  <p align='center'>YouTube Link: https://www.google.com</p>
 </div>
 
-
-  ## YouTube Link
 
 
 # Overview
