@@ -1,32 +1,53 @@
-# PitchPrediction
+
+<p align="center"><img width="570" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/609e82cd-4770-424d-b15a-782def482fb1"></p>
+
+<div align=center><h1>⚾ Pitch Prediction</h1></div>
+
+<div>
+
+  <h3 align='center'>구종예측블라블라</h3>
+  <br>
+  <p align='center'>YouTube Link: www.google.com</p>
+</div>
 
 # Overview
 
-## Brief description
+* Brief description
 
-## Objective
 
-## Expected effect
+123
+
+* Objective
+
+
+123
+
+* Expected effect
+
+
+123
 
 # Key features
 
-## Pitch prediction
+* Pitch prediction
 
-## Reinforcement learning
+* Reinforcement learning
 
-## pitching motion detetcion
+* pitching motion detetcion
 
 # System structure
 
 <img width="800" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/fa9ed2bc-6ac3-4ca3-adb7-fc036fcf826a"><br><br>
 
 
-- [Frontend Server]
-> 123
-- [Backend Server]
-> 123
-- [Data Processing Server]
-> 123
+- [Frontend Server]  
+123
+- [Backend Server]  
+123
+
+- [Data Processing Server]  
+123
+
 
 # User Interface
  - **Web**
@@ -36,12 +57,6 @@
  - **User Input**
 <br>
 <img width="285" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/fcb2c727-6379-40af-8791-69c6e0ef6722">
-
-
- - **Enter Input**
-<br>
-<img width="285" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/b9c15fa8-30e6-4213-9b75-b15c8c949467">
-
 
  - **Click Predict Button**
 <br>
