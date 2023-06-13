@@ -22,7 +22,7 @@
 Hall of Fame outfielder and former Home Run King Hank Aaron once said:  
 "_**Guessing what the pitcher is going to throw is 80% of being a successful hitter**_. The other 20% is just execution."  
   
-This project aims to help batter's batting when they are in the plate by predicting the pitcher's next pitch through predicting the next pitch via a machine learning model** and **action recommendation via reinforcement learning.  
+This project aims to help batter's batting when they are in the plate by predicting the pitcher's next pitch through predicting the next pitch via a machine learning model and action recommendation via reinforcement learning.  
   
 ## Objective
 The objective of this project is simple: Helping batters to improve their batting via predicting the next picth.
@@ -75,7 +75,7 @@ We expect to batters improve their batting through our predictions and action re
   
     It both selected only ‘balls’, ‘strikes’, ‘pre1’ --> but this only has led to lower performance of the models.  
   
-![image](https://github.com/001021/PitchPredictionRL/assets/94168462/e1c715ae-c082-4d6b-99ac-96a8085aedd2) 
+![image](https://github.com/001021/PitchPredictionRL/assets/94168462/e1c715ae-c082-4d6b-99ac-96a8085aedd2)  
    
     After that, we only have chosen features that have p-value lower than 0.05 through Pearson’s correlation.  
   
