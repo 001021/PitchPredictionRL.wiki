@@ -21,25 +21,39 @@
 * Brief description
 
 
-123
+    내용내용내용
 
 * Objective
 
 
-123
+    내용내용내용
+
+
 
 * Expected effect
 
 
-123
+    내용내용내용
 
 # Key features
 
+
+    내용내용내용
+
 * Pitch prediction
+
+
+    내용내용내용
 
 * Reinforcement learning
 
+
+    내용내용내용
+
 * pitching motion detetcion
+
+
+    내용내용내용
 
 # System structure
 
