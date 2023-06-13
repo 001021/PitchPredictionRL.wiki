@@ -3,14 +3,21 @@
 
 <div align=center><h1>⚾ Pitch Prediction</h1></div>
 
-<div>
+<div align=center>
 
-  <h3 align='center'>구종예측블라블라</h3>
+<h3 align='center'>구종 예측블라블라설명</h3>
   <br>
-  <p align='center'>YouTube Link: www.google.com</p>
+  <p align='center'> YouTube Link: https://google.com</p>
+<br>
+  <p align='center'> WebSite : https://pitchingbaseball.duckdns.org/</p>
 </div>
 
+
+  ## YouTube Link
+
+
 # Overview
+
 
 * Brief description
 
