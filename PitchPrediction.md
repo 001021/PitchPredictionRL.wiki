@@ -1,11 +1,16 @@
 
 <p align="center"><img width="570" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/609e82cd-4770-424d-b15a-782def482fb1"></p>
 
-<div>
+<div align='center'>
   <h1>⚾ Pitch Prediction</h1>
   <h3 align='center'>구종 예측 블라블라</h3>
   <br>
-  <p align='center'>YouTube Link: https://www.google.com</p>
+
+<a href="www.google.com">Youtube</a>
+<p>
+<p>
+<a href="https://pitchingbaseball.duckdns.org">Website</a>
+
 </div>
 
 
@@ -42,12 +47,15 @@
 
 
 - [Frontend Server]  
-123
+    * The frontend server uses the React framework
+    * Receives 12 game situation parameters from the user and sends them to the backend server
 - [Backend Server]  
-123
+    * The backend server uses the Spring framework.
+    * Proceed with verification of the value received from the front-end server
+    * The backend server performs preprocessing on the received input values and sends them to the data processing server
 
 - [Data Processing Server]  
-123
+    * Reinforcement learning, pitch prediction, and pitch tipping prediction are performed through the values ​​received from the backend server.
 
 
 # User Interface
@@ -56,15 +64,20 @@
 <img width="800" height="700" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/e4ccca4c-ef10-4e7f-a29d-0743d4c0ceaf">
 
  - **User Input**
+> User needs to input the following baseball game situation:  
+Pitcher name, Strike count, Ball count, Base situation, Out count, Inning, Pitch count, Score difference, Last three pitches thrown
 <br>
 <img width="285" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/fcb2c727-6379-40af-8791-69c6e0ef6722">
 
  - **Click Predict Button**
+> Enter all the variable values regarding the game situation and click the pitch prediction button
 <br>
-<img width="201" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/40b4bdd1-fe69-4004-8e75-3279fb5e2759">
+<img width="201" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/40b4bdd1-fe69-4004-8e75-3279fb5e2759"> 
 
 
  - **Result**
+> The user can see three possible outcomes:
+> pitcher's next pitch prediction, recommended actions for the batter, and pitching motion analysis
 <br>
 <img width="482" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/220493f2-9bd5-4e17-8707-a193ca915c39">
 
