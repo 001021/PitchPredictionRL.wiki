@@ -121,6 +121,22 @@
 
 # Used library
 
+### For the classification models
+* **pybaseball**    
+Used for collecting pitchers' data  
+https://github.com/jldbc/pybaseball  
+
+* **pandas**  
+Used for data analysis  
+https://pandas.pydata.org. 
+
+* **scikit-learn**  
+Used for model training  
+https://scikit-learn.org/stable/  
+
+* **Joblib**   
+Used for model save & load  
+https://joblib.readthedocs.io/en/stable/  
 # Member Informaiton
 
 김민준
