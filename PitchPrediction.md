@@ -3,13 +3,11 @@
 
 <div align='center'>
   <h1>⚾ Pitch Prediction</h1>
-  <h3 align='center'>구종 예측 블라블라</h3>
-  <br>
 
-<a href="www.google.com">Youtube</a>
+<a href="www.google.com">Presentation Video on Youtube</a>
 <p>
 <p>
-<a href="https://pitchingbaseball.duckdns.org">Website</a>
+<a href="https://pitchingbaseball.duckdns.org">Our Website</a>
 
 </div>
 
