@@ -126,11 +126,11 @@ The model is trained using a reward system that evaluates the outcomes of these 
 
 
 
-## pitching motion detection (-> 영상 제공. 영어로 뭐라 해야될지 모르겠음.)
-
-
-    내용내용내용
-
+## Providing a random video of the precited pitch type    
+* **At the result**    
+    You can get the predicted pitch type, an action recommendation and also **a random video of the predicted pitch tpye**.  
+  
+    PPT랑 마찬가지로 이 위치에 결과창(데모 비디오x) 넣어주세요!
 # System structure
 
 <img width="800" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/fa9ed2bc-6ac3-4ca3-adb7-fc036fcf826a"><br><br>
