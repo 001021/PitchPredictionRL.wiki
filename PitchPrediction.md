@@ -145,6 +145,8 @@ The model is trained using a reward system that evaluates the outcomes of these 
 - [Data Processing Server]  
     * Reinforcement learning, pitch prediction, and pitch tipping prediction are performed through the values ​​received from the backend server.
 
+# API
+
 
 # User Interface
  - **Web**
