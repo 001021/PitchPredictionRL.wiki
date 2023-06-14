@@ -94,8 +94,37 @@ We expect to batters improve their batting through our predictions and action re
 
 ## Reinforcement learning
 
+* **Q-Learning**
 
-    내용내용내용
+    Q-Learning is a form of reinforcement learning that enables an agent (in this case, the batter) to make optimal decisions in a given environment (the baseball game) by learning from experience.
+
+**Training with Q-Learning Model**
+
+    To train the Q-Learning model, the pitch prediction results are used as input.
+The pitch type predicted by the pitch prediction algorithm serves as the current state, and the available actions are categorized into three options: swing at the pitch, attempt a cutting hit, or intentionally foul the ball.
+The model is trained using a reward system that evaluates the outcomes of these actions, considering factors such as successful hits, strikes, and outs.
+
+<br>
+<div align="center">
+<b>State / Action / Reward</b>
+</div>
+
+<img src="https://github.com/001021/PitchPredictionRL/assets/84309420/c34a1733-e658-4385-ad55-8b84a3fcec6b" width="300" height="300"/>&nbsp;&nbsp;&nbsp;<img src="https://github.com/001021/PitchPredictionRL/assets/84309420/c46e049d-c648-4343-b840-982dd9ea6b4e" width="400" height="300" />
+
+
+    During the training process, the Q-Learning model updates the Q-values in the Q-table based on the rewards obtained from each action.
+    By repeatedly playing simulated at-bats and refining the Q-values, the model gradually learns the optimal actions to take for each predicted pitch type.
+![training](https://github.com/001021/PitchPredictionRL/assets/84309420/5b06b98c-e638-4f5a-ad92-29a9acb83272)
+
+
+**Action Recommendation Process**
+
+    Once the Q-Learning model has been trained, it can be used to make real-time action recommendations for batters. When a new pitch type is predicted, the model refers to the Q-table to determine the recommended action with the highest expected reward.
+
+![result](https://github.com/001021/PitchPredictionRL/assets/84309420/e2acaed3-baa9-4587-b7bc-ea01510300a7)
+
+
+
 
 ## pitching motion detection (-> 영상 제공. 영어로 뭐라 해야될지 모르겠음.)
 
@@ -183,7 +212,21 @@ https://scikit-learn.org/stable/
 
 * **Joblib**   
 Used for model save & load  
-https://joblib.readthedocs.io/en/stable/  
+https://joblib.readthedocs.io/en/stable/
+
+### For the Reinforcement Learning
+* **random**
+Used for choice random action
+https://docs.python.org/3/library/random.html
+
+* **gym**
+Used for build RL environments
+https://gym.openai.com/docs/
+
+* **predictMain**
+Used for receive pitch prediction
+
+  
 # Member Informaiton
 
 김민준 - Web Server  
