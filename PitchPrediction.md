@@ -128,7 +128,9 @@ The model is trained using a reward system that evaluates the outcomes of these 
 * **At the result**    
     You can get the predicted pitch type, an action recommendation and also **a random video of the predicted pitch tpye**.  
   
-    PPT랑 마찬가지로 이 위치에 결과창(데모 비디오x) 넣어주세요!
+    
+<img width="388" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/f7ec610c-b2bd-4720-88e0-451ec134ba32">
+
 # System structure
 
 <img width="800" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/fa9ed2bc-6ac3-4ca3-adb7-fc036fcf826a"><br><br>
@@ -146,6 +148,72 @@ The model is trained using a reward system that evaluates the outcomes of these 
     * Reinforcement learning, pitch prediction, and pitch tipping prediction are performed through the values ​​received from the backend server.
 
 # API
+Predict next pitch type API
+
+
+|Method|URL|
+|-|-|
+|POST|https://pitchingbaseball.duckdns.org/api/pitch-detection|
+
+요청
+쿼리파라미터
+|Name|Type|Description|Required variable|
+|-|-|-|-|
+|name|String|123|o|
+|score_difference|String|123|o|
+|on_1b|Boolean|123|o|
+|on_2b|Boolean|123|o|
+|on_3b|Boolean|123|o|
+|inning|String|123|o|
+|stand|String|123|o|
+|strikes|String|123|o|
+|balls|String|123|o|
+|pitch_number|String||o|
+|pre1|String|123|o|
+|pre2|String|123|o|
+|pre3|String|123|o|
+
+> 경기상황파라미터를 입력합니다.
+
+응답
+
+|Name|Type|Description|
+|-|-|-|-
+|pitchType|String||
+|probability|String|
+|action|String|
+
+예제
+요청
+	
+	curl -X POST -H "Content-Type: application/json" -d
+    '{
+         "name": "Tyler glasnow", 
+         "score_difference": "7",
+         "on_1b": true,
+         "on_2b": false, 
+         "on_3b": true,
+         "inning" : "7",
+         "stand": "left", 
+         "strikes": "2",
+         "balls" : "1",
+         "pitch_number": "23", 
+         "pre1": "1",
+         "pre2" : "3",
+         "pre3" : "2"
+    }'
+
+<br>
+
+응답
+
+    HTTP/1.1  200 OK Content-Type: application/json;charset=UTF-8  
+    {  
+	    "pitchType":"fastball", 
+	    "probability":"0.777",
+	    "action": "hit"
+    }
+
 
 
 # User Interface
