@@ -215,15 +215,15 @@ Used for model save & load
 https://joblib.readthedocs.io/en/stable/
 
 ### For the Reinforcement Learning
-* **random**
-Used for choice random action
+* **random**  
+Used for choice random action  
 https://docs.python.org/3/library/random.html
 
-* **gym**
-Used for build RL environments
+* **gym**  
+Used for build RL environments  
 https://gym.openai.com/docs/
 
-* **predictMain**
+* **predictMain**  
 Used for receive pitch prediction
 
   
