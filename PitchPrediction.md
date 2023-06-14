@@ -46,7 +46,7 @@ We expect to batters improve their batting through our predictions and action re
 
     Pitch prediction, Action recommendation, Video check
 
-### Pitch prediction
+## Pitch prediction
 * **Data used**    
     The MLB provides tons of pitch data freely.  
   
