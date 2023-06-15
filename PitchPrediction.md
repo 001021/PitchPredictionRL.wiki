@@ -148,44 +148,61 @@ The model is trained using a reward system that evaluates the outcomes of these 
     * Reinforcement learning, pitch prediction, and pitch tipping prediction are performed through the values ​​received from the backend server.
 
 # API
-Predict next pitch type API
 
+- Predict next pithc type API basic information. 
+
+API that receives the predicted next pitch type, probability, and batter behavior recommendation as a result value
+when sending a request by entering the game situation, 
+<br>
 
 |Method|URL|
 |-|-|
 |POST|https://pitchingbaseball.duckdns.org/api/pitch-detection|
 
-요청
-쿼리파라미터
+<br>
+
+- request
+<br>
+
+
 |Name|Type|Description|Required variable|
 |-|-|-|-|
-|name|String|123|o|
-|score_difference|String|123|o|
-|on_1b|Boolean|123|o|
-|on_2b|Boolean|123|o|
-|on_3b|Boolean|123|o|
-|inning|String|123|o|
-|stand|String|123|o|
-|strikes|String|123|o|
-|balls|String|123|o|
-|pitch_number|String||o|
-|pre1|String|123|o|
-|pre2|String|123|o|
-|pre3|String|123|o|
+|name|String|pitcher name|o|
+|score_difference|String|The score difference between the two teams|o|
+|on_1b|Boolean|Whether there is a runner on first base|o|
+|on_2b|Boolean|Whether there is a runner on second base|o|
+|on_3b|Boolean|Whether there is a runner on third base|o|
+|inning|String|current inning|o|
+|stand|String|batter position|o|
+|strikes|String|strike count|o|
+|balls|String|ball count|o|
+|pitch_number|String|The number of pitches thrown by the pitcher|o|
+|pre1|String|The pitch type thrown in the previous pitch|o|
+|pre2|String|The pitch type thrown in the second previous pitch|o|
+|pre3|String|The pitch type thrown in the third previous pitch|o|
 
-> 경기상황파라미터를 입력합니다.
+<br>
 
-응답
+- Response
+
+<br>
 
 |Name|Type|Description|
 |-|-|-|-
-|pitchType|String||
-|probability|String|
-|action|String|
+|pitchType|String|The predicted pitch type that the pitcher is expected to throw next|
+|probability|String|Predictability|
+|action|String|Recommendation for the action the batter should perform|
 
-예제
-요청
-	
+
+<br>
+
+
+- Example
+
+
+<br>
+
+
 	curl -X POST -H "Content-Type: application/json" -d
     '{
          "name": "Tyler glasnow", 
@@ -204,8 +221,6 @@ Predict next pitch type API
     }'
 
 <br>
-
-응답
 
     HTTP/1.1  200 OK Content-Type: application/json;charset=UTF-8  
     {  
