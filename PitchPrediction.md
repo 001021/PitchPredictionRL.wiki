@@ -133,7 +133,8 @@ The model is trained using a reward system that evaluates the outcomes of these 
 
 # System structure
 
-<img width="800" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/fa9ed2bc-6ac3-4ca3-adb7-fc036fcf826a"><br><br>
+<img width="1025" alt="image" src="https://github.com/001021/PitchPredictionRL/assets/75360915/f9b4e243-7dbe-4d60-bcc2-a6069fc85974">
+<br><br>
 
 
 - [Frontend Server]  
