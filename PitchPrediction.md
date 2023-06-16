@@ -7,7 +7,7 @@
 <a href="www.google.com">Presentation Video on Youtube</a>
 <p>
 <p>
-<a href="https://pitchingbaseball.duckdns.org">Our Website</a>
+
 
 </div>
 
