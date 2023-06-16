@@ -5,7 +5,8 @@
   <h1>⚾ Pitch Prediction</h1>
 
 <a href="www.google.com">Presentation Video on Youtube</a><br><br>
-https://pitchingbaseball.duckdns.org/api/pitch-detection
+<a href="https://pitchingbaseball.duckdns.org">Our Website</a>
+
 <p>
 <p>
 
